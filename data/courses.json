@@ -1,0 +1,749 @@
+{
+  "description": "Fictional course section combinations; not real university data",
+  "seed": 3106,
+  "courses": [
+    {
+      "course_id": "DEMO001",
+      "title": "Computational Thinking",
+      "options": [
+        {
+          "option_id": "DEMO001-A",
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO001-B",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "09:00",
+              "end": "10:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO002",
+      "title": "Discrete Reasoning",
+      "options": [
+        {
+          "option_id": "DEMO002-A",
+          "meetings": [
+            {
+              "day": "Fri",
+              "start": "09:00",
+              "end": "10:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO002-B",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO003",
+      "title": "Introduction to Algorithms",
+      "options": [
+        {
+          "option_id": "DEMO003-A",
+          "meetings": [
+            {
+              "day": "Wed",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "09:00",
+              "end": "10:00",
+              "component": "lab"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO003-B",
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "14:00",
+              "end": "15:00",
+              "component": "lab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO004",
+      "title": "Systems Foundations",
+      "options": [
+        {
+          "option_id": "DEMO004-A",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO004-B",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO004-C",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO005",
+      "title": "Software Design",
+      "options": [
+        {
+          "option_id": "DEMO005-A",
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO005-B",
+          "meetings": [
+            {
+              "day": "Wed",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO006",
+      "title": "Data Structures",
+      "options": [
+        {
+          "option_id": "DEMO006-A",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "14:00",
+              "end": "15:00",
+              "component": "tutorial"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO006-B",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "09:00",
+              "end": "10:00",
+              "component": "tutorial"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO006-C",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            },
+            {
+              "day": "Tue",
+              "start": "14:00",
+              "end": "15:00",
+              "component": "tutorial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO007",
+      "title": "Probability for Computing",
+      "options": [
+        {
+          "option_id": "DEMO007-A",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO007-B",
+          "meetings": [
+            {
+              "day": "Wed",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO008",
+      "title": "Applied Statistics",
+      "options": [
+        {
+          "option_id": "DEMO008-A",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO008-B",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO008-C",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO008-D",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "09:00",
+              "end": "10:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO009",
+      "title": "Database Fundamentals",
+      "options": [
+        {
+          "option_id": "DEMO009-A",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            },
+            {
+              "day": "Fri",
+              "start": "09:00",
+              "end": "10:00",
+              "component": "lab"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO009-B",
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "09:00",
+              "end": "10:00",
+              "component": "lab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO010",
+      "title": "Computer Networks",
+      "options": [
+        {
+          "option_id": "DEMO010-A",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO010-B",
+          "meetings": [
+            {
+              "day": "Wed",
+              "start": "09:00",
+              "end": "10:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO010-C",
+          "meetings": [
+            {
+              "day": "Fri",
+              "start": "09:00",
+              "end": "10:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO010-D",
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO011",
+      "title": "Human-Computer Interaction",
+      "options": [
+        {
+          "option_id": "DEMO011-A",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO011-B",
+          "meetings": [
+            {
+              "day": "Wed",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO012",
+      "title": "Linear Algebra Applications",
+      "options": [
+        {
+          "option_id": "DEMO012-A",
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "11:00",
+              "end": "12:00",
+              "component": "tutorial"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO012-B",
+          "meetings": [
+            {
+              "day": "Wed",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "09:00",
+              "end": "10:00",
+              "component": "tutorial"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO012-C",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            },
+            {
+              "day": "Wed",
+              "start": "11:00",
+              "end": "12:00",
+              "component": "tutorial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO013",
+      "title": "Artificial Intelligence Concepts",
+      "options": [
+        {
+          "option_id": "DEMO013-A",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO013-B",
+          "meetings": [
+            {
+              "day": "Fri",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO014",
+      "title": "Operating Systems",
+      "options": [
+        {
+          "option_id": "DEMO014-A",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO014-B",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO015",
+      "title": "Programming Languages",
+      "options": [
+        {
+          "option_id": "DEMO015-A",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "10:30",
+              "end": "11:45",
+              "component": "lecture"
+            },
+            {
+              "day": "Fri",
+              "start": "14:00",
+              "end": "15:00",
+              "component": "lab"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO015-B",
+          "meetings": [
+            {
+              "day": "Fri",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "16:00",
+              "end": "17:00",
+              "component": "lab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO016",
+      "title": "Information Security",
+      "options": [
+        {
+          "option_id": "DEMO016-A",
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO016-B",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO016-C",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO017",
+      "title": "Web Systems",
+      "options": [
+        {
+          "option_id": "DEMO017-A",
+          "meetings": [
+            {
+              "day": "Wed",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO017-B",
+          "meetings": [
+            {
+              "day": "Fri",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO018",
+      "title": "Data Analytics",
+      "options": [
+        {
+          "option_id": "DEMO018-A",
+          "meetings": [
+            {
+              "day": "Fri",
+              "start": "12:00",
+              "end": "13:15",
+              "component": "lecture"
+            },
+            {
+              "day": "Tue",
+              "start": "09:00",
+              "end": "10:00",
+              "component": "tutorial"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO018-B",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            },
+            {
+              "day": "Thu",
+              "start": "14:00",
+              "end": "15:00",
+              "component": "tutorial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO019",
+      "title": "Digital Logic",
+      "options": [
+        {
+          "option_id": "DEMO019-A",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO019-B",
+          "meetings": [
+            {
+              "day": "Thu",
+              "start": "15:00",
+              "end": "16:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course_id": "DEMO020",
+      "title": "Software Quality",
+      "options": [
+        {
+          "option_id": "DEMO020-A",
+          "meetings": [
+            {
+              "day": "Tue",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO020-B",
+          "meetings": [
+            {
+              "day": "Fri",
+              "start": "13:30",
+              "end": "14:45",
+              "component": "lecture"
+            }
+          ]
+        },
+        {
+          "option_id": "DEMO020-C",
+          "meetings": [
+            {
+              "day": "Mon",
+              "start": "09:00",
+              "end": "10:15",
+              "component": "lecture"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
