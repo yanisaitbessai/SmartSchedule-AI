@@ -6,20 +6,26 @@
 
 Constraint-Based Timetable Generation and Minimum-Disruption Repair.
 
-## Current milestone (Week 2, Step 1): Basic Backtracking Search
+## Current milestone (Week 2 complete): Backtracking, MRV, and Forward Checking
 
-This project currently includes:
+The project now includes:
 
-- A reproducible synthetic catalog of **20 fictional courses** with **2–4 alternative section combinations** each.
-- Course/meeting data models, including linked lecture + tutorial/lab meetings.
-- Validation of hard constraints: exactly one option for each requested course, no overlapping meetings, and no unavailable or time-blocked sections.
-- Basic backtracking search to automatically generate a conflict-free timetable.
-- Detection of impossible scheduling cases where no valid timetable exists.
-- Search-node counting to measure how many section assignments are attempted.
-- Unit tests for validation and backtracking.
-- A console program demonstrating automatic timetable generation.
+- A reproducible synthetic catalog of **20 fictional courses** and **49 section options**.
+- Course and meeting data models, including linked lectures, tutorials, and labs.
+- Hard-constraint validation for required course selections, overlapping times, unavailable sections, and blocked times.
+- **Basic backtracking** that finds a valid timetable or reports that no solution exists.
+- **Minimum Remaining Values (MRV)** to select the course with the fewest remaining choices.
+- **Forward checking** to remove incompatible choices after an assignment and detect dead ends early.
+- Search-node counting for comparison between the two search methods.
+- Unit tests covering scheduling constraints, feasible and impossible cases, and heuristic search.
+- A console demonstration comparing both methods on the same scheduling scenario.
 
-**Not implemented yet:** MRV, forward checking, preference optimization, branch-and-bound repair, graphical interface, and benchmark results. These are future milestones.
+**Not implemented yet:** student preference scoring, branch-and-bound schedule repair, the graphical interface, and full benchmark experiments. These are planned for later milestones.
+
+## Requirements
+
+- Python 3.10 or newer
+- No external Python packages required yet
 
 ## Run
 
@@ -30,51 +36,45 @@ py -3 -m unittest discover -s tests -v
 py -3 main.py
 ```
 
-To regenerate the catalog with the same seed (3106):
+To regenerate the same synthetic course dataset (seed 3106):
 
 ```powershell
 py -3 scripts/generate_dataset.py
 ```
 
-## Key Files
+## Key files
 
-- `data/courses.json`: fictional section choices and meeting times
-- `scripts/generate_dataset.py`: deterministic data generator
+- `data/courses.json`: fictional course sections and meeting times
+- `scripts/generate_dataset.py`: reproducible dataset generator
 - `smartschedule/models.py`: Meeting, SectionOption, Course, Preferences
-- `smartschedule/data_loader.py`: JSON loader and catalog validation
+- `smartschedule/data_loader.py`: JSON dataset loader
 - `smartschedule/validation.py`: hard-constraint checks
-- `smartschedule/backtracking.py`: basic backtracking scheduler and search-node counting
-- `tests/test_validation.py`: constraint unit tests
-- `tests/test_backtracking.py`: backtracking unit tests
-- `main.py`: demonstration of automatic timetable generation
+- `smartschedule/backtracking.py`: baseline chronological backtracking and node count
+- `smartschedule/heuristic_search.py`: MRV and forward checking
+- `tests/test_validation.py`: hard-constraint unit tests
+- `tests/test_backtracking.py`: baseline search unit tests
+- `tests/test_heuristic_search.py`: heuristic search and algorithm comparison tests
+- `main.py`: command-line comparison of both solvers
 
-## Constraint Definitions
+## Constraint definitions
 
-**Hard constraints:** Every requested course is assigned exactly one available option; each option bundles any required lecture/tutorial/lab meetings; no pair of meetings overlaps; none can occupy a blocked time. Two adjacent meetings where one ends when the other starts do not conflict.
+**Hard constraints:** one available section combination for every requested course; linked lecture/tutorial/lab meetings remain together; no time overlap with other classes or blocked times. Adjacent meetings do not conflict.
 
-**Soft preferences (planned):** Avoid early start times, minimize timetable gaps, and retain chosen free days. These will be scored during the optimization milestone and are not used for validation.
+**Soft preferences (planned):** avoid early classes, reduce long gaps, and preserve chosen free days. Preference scoring is part of the next milestone, not the current solver.
 
-## Backtracking Algorithm
+## Search algorithms
 
-The basic backtracking algorithm generates a valid timetable by trying available section combinations.
+1. **Basic backtracking:** process the courses in the requested order and try their sections. When a choice conflicts, try another option or backtrack.
+2. **MRV + forward checking:** choose the remaining course with the fewest legal options. After selecting a section, remove conflicting options from the other courses. If any remaining course has no options, backtrack immediately.
 
-1. Select the next requested course.
-2. Try one of its available section combinations.
-3. Check whether the selection satisfies the hard constraints.
-4. If the selection is valid, continue to the next course.
-5. If a conflict occurs, try another section or backtrack to an earlier course.
-6. Return a complete timetable when all courses have been assigned, or report that no solution exists.
+Both methods count attempted section assignments as `nodes_explored`. The enhanced method is designed to reduce unnecessary search, but it is not guaranteed to explore fewer nodes on every single input. Full controlled benchmarks are planned for Week 4 and Week 5.
 
-The algorithm also counts the number of section assignments attempted. This will allow comparisons with MRV and forward checking.
+## Planned milestones
 
-This implementation is the baseline algorithm. It does not yet use search heuristics or preference optimization.
+1. Nov. 9–15: repository, dataset, course models, constraints, validation, and tests — completed.
+2. Nov. 16–22: baseline backtracking, MRV, forward checking, feasible/impossible tests — completed.
+3. Nov. 23–29: preference scoring, minimum-change branch-and-bound repair, regeneration comparison — next.
+4. Nov. 30–Dec. 6: simple interactive timetable view and reproducible benchmarks.
+5. Dec. 7–11: full experiments, charts, report, documentation, demonstration.
 
-## Planned Milestones
-
-1. Nov. 9–15: Repository, fictional dataset, models, hard/soft constraints, validator and tests.
-2. Nov. 16–22: Plain backtracking; MRV and forward checking; feasible/impossible-case tests.
-3. Nov. 23–29: Preference scoring, minimum-change branch-and-bound repair, regeneration comparison.
-4. Nov. 30–Dec. 6: Basic interactive timetable view; reproducible benchmarks and initial metrics.
-5. Dec. 7–11: Full experiments, charts, documentation, report, rehearsal and demonstration.
-
-**Data note:** These are fictional courses and times, not live Carleton University registration data.
+**Data note:** The dataset contains fictional courses and times, not live Carleton University registration data.
