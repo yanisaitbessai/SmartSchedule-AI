@@ -59,7 +59,7 @@ class Course:
 
 @dataclass(frozen=True)
 class Preferences:
-    """Soft preferences, to be scored in the later optimization milestone."""
+    """Student preferences for ranking conflict-free timetables."""
 
     avoid_classes_before: int = 10 * 60
     preferred_days_off: tuple[str, ...] = ()
