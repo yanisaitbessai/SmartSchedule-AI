@@ -6,34 +6,54 @@
 
 Constraint-Based Timetable Generation and Minimum-Disruption Repair.
 
-## Current milestone: Week 3 complete — Preference Scoring and Timetable Repair
+## Current milestone: Week 4, Step 1 — Interactive Timetable Interface
 
-The project currently supports:
+The project now supports:
 
-- A reproducible synthetic dataset of **20 fictional courses and 49 section combinations**, including linked lectures, tutorials, and labs.
-- Hard-constraint validation: one available section combination per requested course, no overlapping classes, and no conflicts with blocked times.
-- Basic chronological backtracking as the generation baseline.
-- MRV (minimum remaining values) and forward checking for more efficient search.
-- Weighted student preference scoring for early starts, long gaps, and missing preferred free days.
-- Preference-optimized generation: find a feasible timetable with the minimum weighted penalty.
-- **Minimum-disruption repair with branch-and-bound**, after a section becomes unavailable or a time block is introduced.
-- **Repair-versus-regeneration comparison** using the same hard constraints and preferences, counting changed course selections, preference penalties, and attempted assignments.
-- Unit tests for feasible and impossible instances, optimality, linked meetings, and disruption scenarios.
+- A reproducible synthetic dataset of **20 fictional courses and 49 section options**, including linked lectures, tutorials, and labs.
+- Hard-constraint validation for unavailable choices, blocked times, and overlapping meetings.
+- Basic backtracking and MRV with forward checking for valid timetable generation.
+- Weighted student preference scores for early starts, excessive gaps, and preferred free days.
+- Preference-optimized schedule generation over feasible timetables.
+- Branch-and-bound minimum-disruption repair, minimizing changed sections first and preference penalties second.
+- Repair-versus-regeneration comparisons and automated correctness tests.
+- **A Tkinter desktop interface** for selecting courses and preferences, generating a weekly timetable, introducing a disruption, comparing repair and regeneration, and highlighting changed sections.
 
-**Not implemented yet:** the interactive weekly timetable interface and full reproducible benchmark experiments (Weeks 4–5).
+**Still planned:** reproducible benchmark scenarios and measurements (Week 4, Step 2), then final experiments, charts, project report, and demonstration (Week 5).
 
-## Requirements and run commands
+## Requirements
 
-Python 3.10 or newer. No third-party Python packages required for this milestone.
+- Python 3.10 or newer (developed with Python 3.13).
+- Tkinter, included with standard Windows Python installations.
+- No third-party Python packages required.
 
-From the project folder:
+## Launch the interactive interface
+
+Open PowerShell in the project folder and run:
 
 ```powershell
-py -3 -m unittest discover -s tests -v
-py -3 main.py
+py -3 -m smartschedule.gui
 ```
 
-To regenerate the synthetic catalog with fixed seed 3106:
+1. Click 1–8 courses in the list (the first four are selected by default).
+2. Choose the earliest preferred start, maximum acceptable gap, and days off.
+3. Click **Generate preference-optimized timetable**.
+4. Under **Introduce a disruption**, choose a selected section to make unavailable **or** specify a weekday time block.
+5. Click **Repair and compare with regeneration**.
+6. Switch between **Original**, **Repair**, and **Regeneration** views. Orange outlines indicate changed course selections. The text panel shows penalties, change counts, and assignment attempts.
+
+The UI limits a selection to eight courses to keep exact optimization manageable and match the 4-, 6-, and 8-course experiment sizes. The full dataset still contains 20 courses. If no feasible timetable exists, the UI reports that rather than displaying an invalid result.
+
+**Demo suggestion:** Keep the initial four courses and Friday as the preferred day off. Generate, then make the selected `DEMO002` option unavailable to see the repair-versus-regeneration comparison.
+
+## Run the existing console demonstration and tests
+
+```powershell
+py -3 main.py
+py -3 -m unittest discover -s tests -v
+```
+
+Regenerate the deterministic fictional dataset (seed 3106):
 
 ```powershell
 py -3 scripts/generate_dataset.py
@@ -41,50 +61,37 @@ py -3 scripts/generate_dataset.py
 
 ## Main files
 
-- `data/courses.json`: synthetic course/section meeting times
+- `data/courses.json`: synthetic course section combinations and meeting times
 - `scripts/generate_dataset.py`: deterministic dataset generator
-- `smartschedule/models.py`: Course, SectionOption, Meeting, Preferences
-- `smartschedule/data_loader.py`: dataset loading and checks
-- `smartschedule/validation.py`: hard-constraint validation
-- `smartschedule/backtracking.py`: baseline backtracking search
+- `smartschedule/models.py`: course, meeting, section, and preference models
+- `smartschedule/data_loader.py`: catalog loader
+- `smartschedule/validation.py`: hard-constraint checks
+- `smartschedule/backtracking.py`: baseline backtracking
 - `smartschedule/heuristic_search.py`: MRV and forward checking
 - `smartschedule/preferences.py`: weighted soft-constraint scoring
-- `smartschedule/preference_search.py`: minimum-preference-penalty generation
-- `smartschedule/repair.py`: branch-and-bound minimum-disruption repair
-- `tests/`: unit tests for validation, generation, preference scoring, and repair
-- `main.py`: console demonstrations, including repair-versus-regeneration comparison
+- `smartschedule/preference_search.py`: minimum-penalty timetable generator
+- `smartschedule/repair.py`: minimum-disruption repair using branch-and-bound
+- `smartschedule/weekly_view.py`: display-ready meeting blocks, change flags, and time utilities
+- `smartschedule/gui.py`: interactive Tkinter desktop application
+- `tests/`: unit tests, including headless weekly-view tests
+- `main.py`: original command-line generation and repair comparisons
 
-## Hard and soft constraints
+## Optimization objectives and measurements
 
-**Hard constraints:** Each requested course gets exactly one available section option. Linked lecture/tutorial/lab meetings remain together. Timetables cannot include overlapping meetings or any blocked times. Adjacent classes are allowed.
+**Hard constraints:** one available section option per requested course; linked lecture/tutorial/lab components remain together; no overlapping meeting times or blocked intervals.
 
-**Soft preferences** are scored as penalties (lower is better):
+**Soft preference penalty (lower is better):** 1 point per minute a meeting starts earlier than the preferred time; 1 point per minute of gap beyond the preferred threshold between consecutive same-day meetings; 180 points per preferred free day containing a class. These are project-defined illustrative weights, not empirically measured preferences.
 
-- **Early starts:** 1 point per minute a meeting starts before 10:00 AM by default.
-- **Long gaps:** 1 point per minute beyond the preferred maximum 60-minute gap between consecutive meetings on the same day.
-- **Lost free days:** 180 points per preferred day off containing any meeting.
+**Repair objective:** minimize the number of changed course selections first; among equally small repairs, minimize the preference penalty. Regeneration ignores the original selection when optimizing preference cost.
 
-These project-defined weights can be changed with `PreferenceWeights`; they are not claimed to be empirically validated preferences.
+`nodes_explored` reports **attempted section assignments**, rather than the total number of nodes in the search tree. `branches_pruned` counts branch-and-bound cutoff events. Full timing and search-effort measurements across reproducible scenarios are planned next.
 
-## Minimum-disruption repair
+## Project milestones
 
-`repair_timetable` takes an original valid schedule and a newly introduced disruption (unavailable sections or blocked meeting times). It finds a valid replacement using **two objectives in priority order**:
+1. Nov. 9–15: dataset, constraints, validator, tests — complete.
+2. Nov. 16–22: baseline backtracking, MRV, forward checking, feasible/impossible tests — complete.
+3. Nov. 23–29: preference scoring, branch-and-bound repair, regeneration comparison — complete.
+4. Nov. 30–Dec. 6: interactive weekly timetable — implemented in Step 1; reproducible benchmarks and initial measurements — Step 2.
+5. Dec. 7–11: final experiments and plots, documentation, report, and live demonstration — upcoming.
 
-1. **Minimize the number of changed course selections.**
-2. **Among repairs with the fewest changes, minimize the weighted preference penalty.**
-
-The solver uses MRV to choose a course, tries original section choices first, and uses forward checking to remove future conflicts. Branch-and-bound prunes branches when a lower bound on unavoidable section changes exceeds the best known repair, or when an equal-change branch cannot improve the preference cost. The preference-cost lower bound includes only unavoidable early-start and occupied-free-day penalties; gaps are excluded because future meetings could fill them.
-
-For a fair comparison, **regeneration** uses `solve_preferred_schedule` with the same disrupted constraints and preferences, but does **not** consider the original section assignments. This means regeneration may achieve a lower preference penalty while changing more selections. Neither approach is guaranteed to require fewer assignment attempts on every instance.
-
-**Metrics:** `nodes_explored` counts attempted section assignments (not all search-tree nodes); `branches_pruned` counts search cutoffs due to branch-and-bound objective bounds; `changed_courses` counts requested courses that have a different selected section combination.
-
-## Milestones
-
-1. Nov. 9–15: repository, synthetic dataset, models, constraints, validator, and tests — complete.
-2. Nov. 16–22: backtracking, MRV, forward checking, feasible/impossible tests — complete.
-3. Nov. 23–29: preference scoring, branch-and-bound minimum-change repair, regeneration comparison — complete.
-4. Nov. 30–Dec. 6: interactive timetable view, reproducible benchmark scenarios, initial measurements — next.
-5. Dec. 7–11: complete experiments, plots, final report, documentation, demo rehearsal.
-
-**Data note:** These are fictional courses and meeting times, not live Carleton University registration data.
+**Data note:** The catalog contains fictional courses and times, not live Carleton University registration data.
