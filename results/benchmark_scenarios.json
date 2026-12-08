@@ -1,0 +1,2149 @@
+{
+  "seed": 3106,
+  "normal_instances_per_size": 20,
+  "scenarios": [
+    {
+      "scenario_id": "N4-01",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO001",
+        "DEMO002",
+        "DEMO013",
+        "DEMO004"
+      ],
+      "target_course": "DEMO002",
+      "early_threshold": 540,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO001": "DEMO001-A",
+        "DEMO002": "DEMO002-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO004": "DEMO004-C"
+      },
+      "unavailable_options": [
+        "DEMO002-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-02",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO005",
+        "DEMO003",
+        "DEMO011",
+        "DEMO018"
+      ],
+      "target_course": "DEMO011",
+      "early_threshold": 660,
+      "days_off": [
+        "Mon"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO005": "DEMO005-B",
+        "DEMO003": "DEMO003-B",
+        "DEMO011": "DEMO011-B",
+        "DEMO018": "DEMO018-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Wed",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-03",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO019",
+        "DEMO006",
+        "DEMO012",
+        "DEMO011"
+      ],
+      "target_course": "DEMO006",
+      "early_threshold": 540,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO019": "DEMO019-A",
+        "DEMO006": "DEMO006-A",
+        "DEMO012": "DEMO012-A",
+        "DEMO011": "DEMO011-B"
+      },
+      "unavailable_options": [
+        "DEMO006-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-04",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO014",
+        "DEMO008",
+        "DEMO006",
+        "DEMO003"
+      ],
+      "target_course": "DEMO008",
+      "early_threshold": 600,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO014": "DEMO014-A",
+        "DEMO006": "DEMO006-C",
+        "DEMO003": "DEMO003-B",
+        "DEMO008": "DEMO008-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-05",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO005",
+        "DEMO018",
+        "DEMO006",
+        "DEMO017"
+      ],
+      "target_course": "DEMO006",
+      "early_threshold": 660,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO005": "DEMO005-B",
+        "DEMO018": "DEMO018-B",
+        "DEMO006": "DEMO006-A",
+        "DEMO017": "DEMO017-A"
+      },
+      "unavailable_options": [
+        "DEMO006-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-06",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO011",
+        "DEMO002",
+        "DEMO013",
+        "DEMO005"
+      ],
+      "target_course": "DEMO002",
+      "early_threshold": 540,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO011": "DEMO011-A",
+        "DEMO002": "DEMO002-A",
+        "DEMO013": "DEMO013-A",
+        "DEMO005": "DEMO005-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Fri",
+          "start": 540,
+          "end": 615
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-07",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO013",
+        "DEMO009",
+        "DEMO018",
+        "DEMO006"
+      ],
+      "target_course": "DEMO006",
+      "early_threshold": 660,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO013": "DEMO013-A",
+        "DEMO009": "DEMO009-A",
+        "DEMO018": "DEMO018-B",
+        "DEMO006": "DEMO006-A"
+      },
+      "unavailable_options": [
+        "DEMO006-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-08",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO019",
+        "DEMO013",
+        "DEMO001",
+        "DEMO008"
+      ],
+      "target_course": "DEMO008",
+      "early_threshold": 600,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO019": "DEMO019-A",
+        "DEMO013": "DEMO013-B",
+        "DEMO001": "DEMO001-A",
+        "DEMO008": "DEMO008-C"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Thu",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-09",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO002",
+        "DEMO009",
+        "DEMO010",
+        "DEMO003"
+      ],
+      "target_course": "DEMO009",
+      "early_threshold": 600,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO002": "DEMO002-A",
+        "DEMO009": "DEMO009-B",
+        "DEMO003": "DEMO003-B",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [
+        "DEMO009-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-10",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO020",
+        "DEMO002",
+        "DEMO019",
+        "DEMO007"
+      ],
+      "target_course": "DEMO020",
+      "early_threshold": 540,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO002": "DEMO002-A",
+        "DEMO019": "DEMO019-A",
+        "DEMO007": "DEMO007-A",
+        "DEMO020": "DEMO020-C"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Mon",
+          "start": 540,
+          "end": 615
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-11",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO012",
+        "DEMO009",
+        "DEMO001",
+        "DEMO020"
+      ],
+      "target_course": "DEMO001",
+      "early_threshold": 600,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO009": "DEMO009-A",
+        "DEMO012": "DEMO012-B",
+        "DEMO001": "DEMO001-A",
+        "DEMO020": "DEMO020-B"
+      },
+      "unavailable_options": [
+        "DEMO001-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-12",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO010",
+        "DEMO004",
+        "DEMO008",
+        "DEMO016"
+      ],
+      "target_course": "DEMO004",
+      "early_threshold": 540,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO004": "DEMO004-C",
+        "DEMO016": "DEMO016-A",
+        "DEMO010": "DEMO010-B",
+        "DEMO008": "DEMO008-D"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Thu",
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-13",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO009",
+        "DEMO017",
+        "DEMO005",
+        "DEMO013"
+      ],
+      "target_course": "DEMO013",
+      "early_threshold": 660,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO009": "DEMO009-B",
+        "DEMO017": "DEMO017-A",
+        "DEMO005": "DEMO005-B",
+        "DEMO013": "DEMO013-B"
+      },
+      "unavailable_options": [
+        "DEMO013-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-14",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO005",
+        "DEMO007",
+        "DEMO008",
+        "DEMO014"
+      ],
+      "target_course": "DEMO008",
+      "early_threshold": 660,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO005": "DEMO005-B",
+        "DEMO007": "DEMO007-A",
+        "DEMO014": "DEMO014-A",
+        "DEMO008": "DEMO008-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-15",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO013",
+        "DEMO017",
+        "DEMO020",
+        "DEMO012"
+      ],
+      "target_course": "DEMO013",
+      "early_threshold": 600,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO013": "DEMO013-A",
+        "DEMO017": "DEMO017-B",
+        "DEMO020": "DEMO020-A",
+        "DEMO012": "DEMO012-A"
+      },
+      "unavailable_options": [
+        "DEMO013-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-16",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO006",
+        "DEMO011",
+        "DEMO003",
+        "DEMO012"
+      ],
+      "target_course": "DEMO006",
+      "early_threshold": 600,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO011": "DEMO011-A",
+        "DEMO006": "DEMO006-A",
+        "DEMO003": "DEMO003-A",
+        "DEMO012": "DEMO012-C"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-17",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO004",
+        "DEMO007",
+        "DEMO015",
+        "DEMO010"
+      ],
+      "target_course": "DEMO015",
+      "early_threshold": 600,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO007": "DEMO007-A",
+        "DEMO015": "DEMO015-A",
+        "DEMO004": "DEMO004-B",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [
+        "DEMO015-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-18",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO015",
+        "DEMO017",
+        "DEMO020",
+        "DEMO005"
+      ],
+      "target_course": "DEMO005",
+      "early_threshold": 600,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO015": "DEMO015-B",
+        "DEMO017": "DEMO017-A",
+        "DEMO005": "DEMO005-A",
+        "DEMO020": "DEMO020-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Mon",
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-19",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO001",
+        "DEMO007",
+        "DEMO003",
+        "DEMO013"
+      ],
+      "target_course": "DEMO007",
+      "early_threshold": 660,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO001": "DEMO001-A",
+        "DEMO003": "DEMO003-A",
+        "DEMO007": "DEMO007-A",
+        "DEMO013": "DEMO013-A"
+      },
+      "unavailable_options": [
+        "DEMO007-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N4-20",
+      "course_count": 4,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO008",
+        "DEMO004",
+        "DEMO016",
+        "DEMO002"
+      ],
+      "target_course": "DEMO008",
+      "early_threshold": 600,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO002": "DEMO002-B",
+        "DEMO004": "DEMO004-B",
+        "DEMO016": "DEMO016-A",
+        "DEMO008": "DEMO008-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Thu",
+          "start": 810,
+          "end": 885
+        }
+      ]
+    },
+    {
+      "scenario_id": "N4-IMP",
+      "course_count": 4,
+      "kind": "impossible",
+      "disruption_type": "all_options_unavailable",
+      "courses": [
+        "DEMO015",
+        "DEMO020",
+        "DEMO004",
+        "DEMO008"
+      ],
+      "target_course": "DEMO008",
+      "early_threshold": 660,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO015": "DEMO015-B",
+        "DEMO020": "DEMO020-A",
+        "DEMO004": "DEMO004-A",
+        "DEMO008": "DEMO008-B"
+      },
+      "unavailable_options": [
+        "DEMO008-A",
+        "DEMO008-B",
+        "DEMO008-C",
+        "DEMO008-D"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-01",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO004",
+        "DEMO014",
+        "DEMO011",
+        "DEMO003",
+        "DEMO002",
+        "DEMO006"
+      ],
+      "target_course": "DEMO002",
+      "early_threshold": 540,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO014": "DEMO014-B",
+        "DEMO004": "DEMO004-B",
+        "DEMO011": "DEMO011-B",
+        "DEMO003": "DEMO003-B",
+        "DEMO002": "DEMO002-B",
+        "DEMO006": "DEMO006-C"
+      },
+      "unavailable_options": [
+        "DEMO002-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-02",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO002",
+        "DEMO009",
+        "DEMO006",
+        "DEMO018",
+        "DEMO007",
+        "DEMO015"
+      ],
+      "target_course": "DEMO006",
+      "early_threshold": 660,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO002": "DEMO002-B",
+        "DEMO015": "DEMO015-B",
+        "DEMO018": "DEMO018-B",
+        "DEMO006": "DEMO006-A",
+        "DEMO007": "DEMO007-B",
+        "DEMO009": "DEMO009-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-03",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO019",
+        "DEMO020",
+        "DEMO009",
+        "DEMO017",
+        "DEMO002",
+        "DEMO018"
+      ],
+      "target_course": "DEMO020",
+      "early_threshold": 600,
+      "days_off": [
+        "Mon"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO019": "DEMO019-A",
+        "DEMO018": "DEMO018-A",
+        "DEMO009": "DEMO009-A",
+        "DEMO002": "DEMO002-B",
+        "DEMO017": "DEMO017-A",
+        "DEMO020": "DEMO020-B"
+      },
+      "unavailable_options": [
+        "DEMO020-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-04",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO004",
+        "DEMO017",
+        "DEMO014",
+        "DEMO003",
+        "DEMO012",
+        "DEMO019"
+      ],
+      "target_course": "DEMO019",
+      "early_threshold": 600,
+      "days_off": [
+        "Mon"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO017": "DEMO017-B",
+        "DEMO014": "DEMO014-A",
+        "DEMO019": "DEMO019-B",
+        "DEMO003": "DEMO003-A",
+        "DEMO012": "DEMO012-C",
+        "DEMO004": "DEMO004-C"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Thu",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-05",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO015",
+        "DEMO019",
+        "DEMO016",
+        "DEMO008",
+        "DEMO011",
+        "DEMO004"
+      ],
+      "target_course": "DEMO019",
+      "early_threshold": 540,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO015": "DEMO015-A",
+        "DEMO019": "DEMO019-A",
+        "DEMO011": "DEMO011-A",
+        "DEMO004": "DEMO004-B",
+        "DEMO016": "DEMO016-B",
+        "DEMO008": "DEMO008-C"
+      },
+      "unavailable_options": [
+        "DEMO019-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-06",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO007",
+        "DEMO002",
+        "DEMO001",
+        "DEMO003",
+        "DEMO020",
+        "DEMO015"
+      ],
+      "target_course": "DEMO020",
+      "early_threshold": 600,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO007": "DEMO007-B",
+        "DEMO002": "DEMO002-A",
+        "DEMO001": "DEMO001-B",
+        "DEMO003": "DEMO003-B",
+        "DEMO015": "DEMO015-A",
+        "DEMO020": "DEMO020-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 810,
+          "end": 885
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-07",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO010",
+        "DEMO012",
+        "DEMO017",
+        "DEMO015",
+        "DEMO013",
+        "DEMO005"
+      ],
+      "target_course": "DEMO010",
+      "early_threshold": 540,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO017": "DEMO017-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO015": "DEMO015-A",
+        "DEMO005": "DEMO005-A",
+        "DEMO010": "DEMO010-C",
+        "DEMO012": "DEMO012-A"
+      },
+      "unavailable_options": [
+        "DEMO010-C"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-08",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO009",
+        "DEMO010",
+        "DEMO005",
+        "DEMO007",
+        "DEMO003",
+        "DEMO014"
+      ],
+      "target_course": "DEMO005",
+      "early_threshold": 600,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO009": "DEMO009-A",
+        "DEMO005": "DEMO005-B",
+        "DEMO003": "DEMO003-B",
+        "DEMO007": "DEMO007-A",
+        "DEMO014": "DEMO014-B",
+        "DEMO010": "DEMO010-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Wed",
+          "start": 720,
+          "end": 795
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-09",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO003",
+        "DEMO014",
+        "DEMO001",
+        "DEMO009",
+        "DEMO020",
+        "DEMO011"
+      ],
+      "target_course": "DEMO020",
+      "early_threshold": 660,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO003": "DEMO003-B",
+        "DEMO001": "DEMO001-B",
+        "DEMO009": "DEMO009-A",
+        "DEMO011": "DEMO011-B",
+        "DEMO014": "DEMO014-A",
+        "DEMO020": "DEMO020-B"
+      },
+      "unavailable_options": [
+        "DEMO020-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-10",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO013",
+        "DEMO011",
+        "DEMO007",
+        "DEMO014",
+        "DEMO006",
+        "DEMO005"
+      ],
+      "target_course": "DEMO006",
+      "early_threshold": 540,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO013": "DEMO013-A",
+        "DEMO011": "DEMO011-B",
+        "DEMO007": "DEMO007-A",
+        "DEMO014": "DEMO014-A",
+        "DEMO006": "DEMO006-A",
+        "DEMO005": "DEMO005-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-11",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO012",
+        "DEMO005",
+        "DEMO009",
+        "DEMO020",
+        "DEMO002",
+        "DEMO011"
+      ],
+      "target_course": "DEMO020",
+      "early_threshold": 540,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO005": "DEMO005-A",
+        "DEMO009": "DEMO009-A",
+        "DEMO002": "DEMO002-B",
+        "DEMO011": "DEMO011-B",
+        "DEMO012": "DEMO012-B",
+        "DEMO020": "DEMO020-C"
+      },
+      "unavailable_options": [
+        "DEMO020-C"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-12",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO006",
+        "DEMO017",
+        "DEMO005",
+        "DEMO015",
+        "DEMO008",
+        "DEMO013"
+      ],
+      "target_course": "DEMO013",
+      "early_threshold": 660,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO017": "DEMO017-A",
+        "DEMO005": "DEMO005-B",
+        "DEMO015": "DEMO015-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO006": "DEMO006-A",
+        "DEMO008": "DEMO008-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 720,
+          "end": 795
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-13",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO019",
+        "DEMO001",
+        "DEMO015",
+        "DEMO008",
+        "DEMO017",
+        "DEMO002"
+      ],
+      "target_course": "DEMO017",
+      "early_threshold": 540,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO019": "DEMO019-A",
+        "DEMO001": "DEMO001-A",
+        "DEMO015": "DEMO015-A",
+        "DEMO002": "DEMO002-A",
+        "DEMO017": "DEMO017-B",
+        "DEMO008": "DEMO008-C"
+      },
+      "unavailable_options": [
+        "DEMO017-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-14",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO010",
+        "DEMO004",
+        "DEMO002",
+        "DEMO007",
+        "DEMO001",
+        "DEMO013"
+      ],
+      "target_course": "DEMO002",
+      "early_threshold": 660,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO002": "DEMO002-B",
+        "DEMO007": "DEMO007-A",
+        "DEMO001": "DEMO001-A",
+        "DEMO013": "DEMO013-A",
+        "DEMO004": "DEMO004-A",
+        "DEMO010": "DEMO010-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-15",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO010",
+        "DEMO016",
+        "DEMO005",
+        "DEMO007",
+        "DEMO011",
+        "DEMO002"
+      ],
+      "target_course": "DEMO002",
+      "early_threshold": 660,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO005": "DEMO005-B",
+        "DEMO007": "DEMO007-A",
+        "DEMO011": "DEMO011-B",
+        "DEMO002": "DEMO002-B",
+        "DEMO010": "DEMO010-D",
+        "DEMO016": "DEMO016-C"
+      },
+      "unavailable_options": [
+        "DEMO002-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-16",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO015",
+        "DEMO012",
+        "DEMO017",
+        "DEMO014",
+        "DEMO020",
+        "DEMO007"
+      ],
+      "target_course": "DEMO020",
+      "early_threshold": 600,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO015": "DEMO015-A",
+        "DEMO017": "DEMO017-B",
+        "DEMO014": "DEMO014-B",
+        "DEMO020": "DEMO020-A",
+        "DEMO007": "DEMO007-B",
+        "DEMO012": "DEMO012-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 810,
+          "end": 885
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-17",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO018",
+        "DEMO006",
+        "DEMO012",
+        "DEMO013",
+        "DEMO009",
+        "DEMO003"
+      ],
+      "target_course": "DEMO003",
+      "early_threshold": 600,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO018": "DEMO018-A",
+        "DEMO013": "DEMO013-A",
+        "DEMO009": "DEMO009-A",
+        "DEMO006": "DEMO006-A",
+        "DEMO012": "DEMO012-C",
+        "DEMO003": "DEMO003-A"
+      },
+      "unavailable_options": [
+        "DEMO003-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-18",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO006",
+        "DEMO002",
+        "DEMO017",
+        "DEMO013",
+        "DEMO016",
+        "DEMO018"
+      ],
+      "target_course": "DEMO002",
+      "early_threshold": 540,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO002": "DEMO002-B",
+        "DEMO017": "DEMO017-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO016": "DEMO016-A",
+        "DEMO018": "DEMO018-A",
+        "DEMO006": "DEMO006-C"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-19",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO017",
+        "DEMO003",
+        "DEMO012",
+        "DEMO019",
+        "DEMO013",
+        "DEMO016"
+      ],
+      "target_course": "DEMO019",
+      "early_threshold": 660,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO017": "DEMO017-A",
+        "DEMO003": "DEMO003-B",
+        "DEMO012": "DEMO012-A",
+        "DEMO019": "DEMO019-A",
+        "DEMO013": "DEMO013-A",
+        "DEMO016": "DEMO016-B"
+      },
+      "unavailable_options": [
+        "DEMO019-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N6-20",
+      "course_count": 6,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO020",
+        "DEMO015",
+        "DEMO010",
+        "DEMO014",
+        "DEMO005",
+        "DEMO009"
+      ],
+      "target_course": "DEMO009",
+      "early_threshold": 540,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO015": "DEMO015-B",
+        "DEMO014": "DEMO014-A",
+        "DEMO005": "DEMO005-A",
+        "DEMO009": "DEMO009-A",
+        "DEMO010": "DEMO010-A",
+        "DEMO020": "DEMO020-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Thu",
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "scenario_id": "N6-IMP",
+      "course_count": 6,
+      "kind": "impossible",
+      "disruption_type": "all_options_unavailable",
+      "courses": [
+        "DEMO003",
+        "DEMO004",
+        "DEMO002",
+        "DEMO005",
+        "DEMO012",
+        "DEMO016"
+      ],
+      "target_course": "DEMO002",
+      "early_threshold": 540,
+      "days_off": [
+        "Mon"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO003": "DEMO003-A",
+        "DEMO005": "DEMO005-A",
+        "DEMO002": "DEMO002-A",
+        "DEMO012": "DEMO012-A",
+        "DEMO004": "DEMO004-A",
+        "DEMO016": "DEMO016-B"
+      },
+      "unavailable_options": [
+        "DEMO002-A",
+        "DEMO002-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-01",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO002",
+        "DEMO004",
+        "DEMO001",
+        "DEMO019",
+        "DEMO008",
+        "DEMO018",
+        "DEMO011",
+        "DEMO012"
+      ],
+      "target_course": "DEMO008",
+      "early_threshold": 540,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO002": "DEMO002-B",
+        "DEMO001": "DEMO001-B",
+        "DEMO019": "DEMO019-A",
+        "DEMO018": "DEMO018-A",
+        "DEMO008": "DEMO008-C",
+        "DEMO011": "DEMO011-B",
+        "DEMO012": "DEMO012-A",
+        "DEMO004": "DEMO004-B"
+      },
+      "unavailable_options": [
+        "DEMO008-C"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-02",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO017",
+        "DEMO013",
+        "DEMO001",
+        "DEMO009",
+        "DEMO010",
+        "DEMO007",
+        "DEMO012",
+        "DEMO011"
+      ],
+      "target_course": "DEMO010",
+      "early_threshold": 660,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO017": "DEMO017-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO001": "DEMO001-A",
+        "DEMO009": "DEMO009-B",
+        "DEMO012": "DEMO012-C",
+        "DEMO007": "DEMO007-B",
+        "DEMO011": "DEMO011-A",
+        "DEMO010": "DEMO010-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Tue",
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-03",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO018",
+        "DEMO019",
+        "DEMO007",
+        "DEMO005",
+        "DEMO017",
+        "DEMO002",
+        "DEMO008",
+        "DEMO015"
+      ],
+      "target_course": "DEMO018",
+      "early_threshold": 600,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO018": "DEMO018-A",
+        "DEMO015": "DEMO015-A",
+        "DEMO002": "DEMO002-A",
+        "DEMO019": "DEMO019-A",
+        "DEMO007": "DEMO007-B",
+        "DEMO017": "DEMO017-B",
+        "DEMO005": "DEMO005-A",
+        "DEMO008": "DEMO008-C"
+      },
+      "unavailable_options": [
+        "DEMO018-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-04",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO009",
+        "DEMO017",
+        "DEMO019",
+        "DEMO014",
+        "DEMO010",
+        "DEMO016",
+        "DEMO011",
+        "DEMO012"
+      ],
+      "target_course": "DEMO009",
+      "early_threshold": 540,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO009": "DEMO009-B",
+        "DEMO012": "DEMO012-C",
+        "DEMO017": "DEMO017-B",
+        "DEMO019": "DEMO019-A",
+        "DEMO014": "DEMO014-B",
+        "DEMO016": "DEMO016-B",
+        "DEMO011": "DEMO011-A",
+        "DEMO010": "DEMO010-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Mon",
+          "start": 720,
+          "end": 795
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-05",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO004",
+        "DEMO002",
+        "DEMO013",
+        "DEMO017",
+        "DEMO020",
+        "DEMO016",
+        "DEMO018",
+        "DEMO015"
+      ],
+      "target_course": "DEMO016",
+      "early_threshold": 600,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO002": "DEMO002-B",
+        "DEMO015": "DEMO015-B",
+        "DEMO018": "DEMO018-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO004": "DEMO004-A",
+        "DEMO017": "DEMO017-A",
+        "DEMO020": "DEMO020-B",
+        "DEMO016": "DEMO016-A"
+      },
+      "unavailable_options": [
+        "DEMO016-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-06",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO008",
+        "DEMO017",
+        "DEMO002",
+        "DEMO016",
+        "DEMO012",
+        "DEMO010",
+        "DEMO015",
+        "DEMO007"
+      ],
+      "target_course": "DEMO015",
+      "early_threshold": 540,
+      "days_off": [
+        "Mon"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO017": "DEMO017-B",
+        "DEMO002": "DEMO002-B",
+        "DEMO015": "DEMO015-B",
+        "DEMO007": "DEMO007-B",
+        "DEMO008": "DEMO008-A",
+        "DEMO016": "DEMO016-C",
+        "DEMO012": "DEMO012-C",
+        "DEMO010": "DEMO010-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Fri",
+          "start": 720,
+          "end": 795
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-07",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO011",
+        "DEMO009",
+        "DEMO015",
+        "DEMO007",
+        "DEMO012",
+        "DEMO018",
+        "DEMO002",
+        "DEMO010"
+      ],
+      "target_course": "DEMO002",
+      "early_threshold": 660,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO011": "DEMO011-A",
+        "DEMO009": "DEMO009-B",
+        "DEMO012": "DEMO012-C",
+        "DEMO007": "DEMO007-B",
+        "DEMO018": "DEMO018-A",
+        "DEMO015": "DEMO015-A",
+        "DEMO002": "DEMO002-A",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [
+        "DEMO002-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-08",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO012",
+        "DEMO001",
+        "DEMO017",
+        "DEMO003",
+        "DEMO007",
+        "DEMO013",
+        "DEMO006",
+        "DEMO009"
+      ],
+      "target_course": "DEMO017",
+      "early_threshold": 660,
+      "days_off": [
+        "Mon"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO001": "DEMO001-A",
+        "DEMO003": "DEMO003-A",
+        "DEMO009": "DEMO009-A",
+        "DEMO012": "DEMO012-C",
+        "DEMO007": "DEMO007-B",
+        "DEMO017": "DEMO017-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO006": "DEMO006-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Fri",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-09",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO002",
+        "DEMO006",
+        "DEMO007",
+        "DEMO018",
+        "DEMO014",
+        "DEMO019",
+        "DEMO016",
+        "DEMO005"
+      ],
+      "target_course": "DEMO019",
+      "early_threshold": 540,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO002": "DEMO002-B",
+        "DEMO007": "DEMO007-A",
+        "DEMO018": "DEMO018-A",
+        "DEMO006": "DEMO006-A",
+        "DEMO014": "DEMO014-A",
+        "DEMO019": "DEMO019-B",
+        "DEMO005": "DEMO005-A",
+        "DEMO016": "DEMO016-C"
+      },
+      "unavailable_options": [
+        "DEMO019-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-10",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO020",
+        "DEMO019",
+        "DEMO011",
+        "DEMO014",
+        "DEMO008",
+        "DEMO018",
+        "DEMO010",
+        "DEMO002"
+      ],
+      "target_course": "DEMO018",
+      "early_threshold": 600,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO019": "DEMO019-B",
+        "DEMO011": "DEMO011-A",
+        "DEMO014": "DEMO014-A",
+        "DEMO018": "DEMO018-A",
+        "DEMO008": "DEMO008-D",
+        "DEMO002": "DEMO002-B",
+        "DEMO020": "DEMO020-B",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Fri",
+          "start": 720,
+          "end": 795
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-11",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO009",
+        "DEMO014",
+        "DEMO003",
+        "DEMO008",
+        "DEMO011",
+        "DEMO020",
+        "DEMO015",
+        "DEMO017"
+      ],
+      "target_course": "DEMO020",
+      "early_threshold": 660,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO009": "DEMO009-B",
+        "DEMO003": "DEMO003-B",
+        "DEMO014": "DEMO014-A",
+        "DEMO008": "DEMO008-A",
+        "DEMO011": "DEMO011-A",
+        "DEMO015": "DEMO015-B",
+        "DEMO017": "DEMO017-A",
+        "DEMO020": "DEMO020-A"
+      },
+      "unavailable_options": [
+        "DEMO020-A"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-12",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO008",
+        "DEMO019",
+        "DEMO017",
+        "DEMO012",
+        "DEMO014",
+        "DEMO013",
+        "DEMO011",
+        "DEMO020"
+      ],
+      "target_course": "DEMO020",
+      "early_threshold": 600,
+      "days_off": [
+        "Mon"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO019": "DEMO019-A",
+        "DEMO014": "DEMO014-B",
+        "DEMO008": "DEMO008-C",
+        "DEMO017": "DEMO017-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO011": "DEMO011-A",
+        "DEMO012": "DEMO012-C",
+        "DEMO020": "DEMO020-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Fri",
+          "start": 810,
+          "end": 885
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-13",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO018",
+        "DEMO011",
+        "DEMO004",
+        "DEMO006",
+        "DEMO010",
+        "DEMO009",
+        "DEMO002",
+        "DEMO014"
+      ],
+      "target_course": "DEMO014",
+      "early_threshold": 660,
+      "days_off": [
+        "Thu"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO018": "DEMO018-A",
+        "DEMO011": "DEMO011-B",
+        "DEMO009": "DEMO009-B",
+        "DEMO002": "DEMO002-B",
+        "DEMO014": "DEMO014-B",
+        "DEMO004": "DEMO004-B",
+        "DEMO006": "DEMO006-C",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [
+        "DEMO014-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-14",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO010",
+        "DEMO015",
+        "DEMO020",
+        "DEMO005",
+        "DEMO013",
+        "DEMO003",
+        "DEMO019",
+        "DEMO009"
+      ],
+      "target_course": "DEMO015",
+      "early_threshold": 660,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO015": "DEMO015-B",
+        "DEMO019": "DEMO019-A",
+        "DEMO005": "DEMO005-B",
+        "DEMO003": "DEMO003-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO009": "DEMO009-A",
+        "DEMO010": "DEMO010-A",
+        "DEMO020": "DEMO020-A"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Fri",
+          "start": 720,
+          "end": 795
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-15",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO009",
+        "DEMO020",
+        "DEMO013",
+        "DEMO007",
+        "DEMO019",
+        "DEMO012",
+        "DEMO015",
+        "DEMO003"
+      ],
+      "target_course": "DEMO015",
+      "early_threshold": 600,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO009": "DEMO009-A",
+        "DEMO013": "DEMO013-A",
+        "DEMO007": "DEMO007-B",
+        "DEMO019": "DEMO019-A",
+        "DEMO012": "DEMO012-C",
+        "DEMO020": "DEMO020-B",
+        "DEMO015": "DEMO015-B",
+        "DEMO003": "DEMO003-B"
+      },
+      "unavailable_options": [
+        "DEMO015-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-16",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO008",
+        "DEMO017",
+        "DEMO009",
+        "DEMO001",
+        "DEMO007",
+        "DEMO015",
+        "DEMO004",
+        "DEMO005"
+      ],
+      "target_course": "DEMO017",
+      "early_threshold": 600,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 60,
+      "original_schedule": {
+        "DEMO017": "DEMO017-B",
+        "DEMO009": "DEMO009-B",
+        "DEMO001": "DEMO001-A",
+        "DEMO007": "DEMO007-A",
+        "DEMO015": "DEMO015-A",
+        "DEMO005": "DEMO005-A",
+        "DEMO008": "DEMO008-A",
+        "DEMO004": "DEMO004-B"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Fri",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-17",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO017",
+        "DEMO018",
+        "DEMO009",
+        "DEMO007",
+        "DEMO005",
+        "DEMO006",
+        "DEMO002",
+        "DEMO010"
+      ],
+      "target_course": "DEMO005",
+      "early_threshold": 540,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO017": "DEMO017-A",
+        "DEMO007": "DEMO007-A",
+        "DEMO018": "DEMO018-A",
+        "DEMO009": "DEMO009-B",
+        "DEMO005": "DEMO005-B",
+        "DEMO006": "DEMO006-A",
+        "DEMO002": "DEMO002-B",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [
+        "DEMO005-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-18",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO018",
+        "DEMO010",
+        "DEMO007",
+        "DEMO004",
+        "DEMO020",
+        "DEMO001",
+        "DEMO011",
+        "DEMO002"
+      ],
+      "target_course": "DEMO007",
+      "early_threshold": 660,
+      "days_off": [
+        "Tue"
+      ],
+      "max_gap_minutes": 90,
+      "original_schedule": {
+        "DEMO018": "DEMO018-B",
+        "DEMO007": "DEMO007-B",
+        "DEMO011": "DEMO011-A",
+        "DEMO004": "DEMO004-B",
+        "DEMO020": "DEMO020-B",
+        "DEMO001": "DEMO001-A",
+        "DEMO002": "DEMO002-B",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Wed",
+          "start": 900,
+          "end": 975
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-19",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "section_unavailable",
+      "courses": [
+        "DEMO019",
+        "DEMO002",
+        "DEMO007",
+        "DEMO017",
+        "DEMO009",
+        "DEMO005",
+        "DEMO014",
+        "DEMO010"
+      ],
+      "target_course": "DEMO014",
+      "early_threshold": 600,
+      "days_off": [
+        "Fri"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO019": "DEMO019-A",
+        "DEMO014": "DEMO014-B",
+        "DEMO002": "DEMO002-B",
+        "DEMO007": "DEMO007-A",
+        "DEMO017": "DEMO017-A",
+        "DEMO009": "DEMO009-B",
+        "DEMO005": "DEMO005-B",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [
+        "DEMO014-B"
+      ],
+      "blocked_meetings": []
+    },
+    {
+      "scenario_id": "N8-20",
+      "course_count": 8,
+      "kind": "normal",
+      "disruption_type": "blocked_meeting",
+      "courses": [
+        "DEMO012",
+        "DEMO003",
+        "DEMO015",
+        "DEMO016",
+        "DEMO018",
+        "DEMO010",
+        "DEMO002",
+        "DEMO013"
+      ],
+      "target_course": "DEMO010",
+      "early_threshold": 660,
+      "days_off": [
+        "Mon"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO003": "DEMO003-B",
+        "DEMO012": "DEMO012-A",
+        "DEMO015": "DEMO015-B",
+        "DEMO018": "DEMO018-B",
+        "DEMO016": "DEMO016-B",
+        "DEMO002": "DEMO002-B",
+        "DEMO013": "DEMO013-A",
+        "DEMO010": "DEMO010-D"
+      },
+      "unavailable_options": [],
+      "blocked_meetings": [
+        {
+          "day": "Mon",
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "scenario_id": "N8-IMP",
+      "course_count": 8,
+      "kind": "impossible",
+      "disruption_type": "all_options_unavailable",
+      "courses": [
+        "DEMO004",
+        "DEMO016",
+        "DEMO011",
+        "DEMO008",
+        "DEMO014",
+        "DEMO006",
+        "DEMO012",
+        "DEMO001"
+      ],
+      "target_course": "DEMO008",
+      "early_threshold": 600,
+      "days_off": [
+        "Wed"
+      ],
+      "max_gap_minutes": 30,
+      "original_schedule": {
+        "DEMO011": "DEMO011-B",
+        "DEMO014": "DEMO014-A",
+        "DEMO006": "DEMO006-C",
+        "DEMO012": "DEMO012-B",
+        "DEMO001": "DEMO001-A",
+        "DEMO004": "DEMO004-A",
+        "DEMO008": "DEMO008-C",
+        "DEMO016": "DEMO016-B"
+      },
+      "unavailable_options": [
+        "DEMO008-A",
+        "DEMO008-B",
+        "DEMO008-C",
+        "DEMO008-D"
+      ],
+      "blocked_meetings": []
+    }
+  ]
+}
